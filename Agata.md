@@ -1,0 +1,1 @@
+Matematyka królową nauk!
